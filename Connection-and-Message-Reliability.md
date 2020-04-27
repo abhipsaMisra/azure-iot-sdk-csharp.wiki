@@ -47,7 +47,7 @@ The Azure IoT SDK connection then generates and sends new SAS tokens periodicall
 The internal behavior is different depending on the transport protocol used:
 
 ***
-***
+
 
 
 |**Transport**|**Behavior**|
