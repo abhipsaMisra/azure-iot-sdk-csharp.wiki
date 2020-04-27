@@ -52,8 +52,8 @@ The internal behavior is different depending on the transport protocol used:
 
 |**Transport**|**Behavior**|
 |-|-|
-|MQTT|SAS tokens are valid for 1 hour, and a new one is sent every 48 minutes. Every time a new SAS token needs to be sent, the client will disconnect from the Azure IoT Hub and reconnect.|
-|AMQP|SAS tokens are valid for 1 hour, and a new one is sent every 48 minutes. Client is not disconnected when a new SAS token is sent.|
+|MQTT|SAS tokens are valid for 1 hour, and a new one is sent every **48 minutes**. Every time a new SAS token needs to be sent, the client will disconnect from the Azure IoT Hub and reconnect.|
+|AMQP|SAS tokens are valid for 1 hour, and a new one is sent every **48 minutes**. Client is not disconnected when a new SAS token is sent.|
 |HTTP|There is no persistent connection; a new SAS token (valid for 1 hour) is created and sent with each request to the Azure IoT Hub.|
 
 
@@ -62,7 +62,7 @@ Both the SAS token lifetime and refresh rate are configurable on AMQP transport 
 
 ### Connection Establishment and Retry Logic
 
-The design of the Azure IoT C SDK is composed of layers, each of them assigned specific responsibilities:
+The design of the Azure IoT SDK for .NET is composed of layers, each of them assigned specific responsibilities:
 
 | **Layer**                 | **C module**                                                                                                        | **Purpose**                                                                                                                                                                                                                                                                                              |
 |---------------------------|---------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
