@@ -1,1 +1,0 @@
-IoT Hub Device Client
