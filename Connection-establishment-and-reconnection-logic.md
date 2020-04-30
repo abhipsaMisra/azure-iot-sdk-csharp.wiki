@@ -1,5 +1,5 @@
-### Connection establishment - Chain of responsibility
+## Connection establishment - Chain of responsibility
 
-### Retry mechanism
+## Retry mechanism
 
-### Device operation behavior on reconnection
+## Device operation behavior on reconnection
